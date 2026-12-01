@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4fa;
+  color: #5e6778;
+  padding: 24px 16px;
+  display: flex;
+  justify-content: center;
+}
+
+.container {
+  width: 100%;
+  max-width: 700px;
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.06);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.title-wrap {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header h1 {
+  font-size: 22px;
+  color: #1c202b;
+}
+
+.badge {
+  background-color: #0a327b;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 2px 10px;
+  border-radius: 6px;
+}
+
+.mark-read {
+  background: none;
+  border: none;
+  color: #5e6778;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.mark-read:hover {
+  color: #0a327b;
+}
+
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 16px;
+  border-radius: 12px;
+}
+
+.item.unread {
+  background-color: #f7fafd;
+}
+
+.avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.content {
+  flex: 1;
+}
+
+.text {
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.text strong {
+  color: #1c202b;
+}
+
+.link {
+  font-weight: bold;
+  color: #5e6778;
+  margin-left: 4px;
+}
+
+.group {
+  font-weight: bold;
+  color: #0a327b;
+  margin-left: 4px;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  background-color: #f65552;
+  border-radius: 50%;
+  margin-left: 6px;
+  vertical-align: middle;
+}
+
+.time {
+  display: block;
+  font-size: 13px;
+  color: #939dae;
+  margin-top: 4px;
+}
+
+.message-box {
+  margin-top: 12px;
+  padding: 14px 16px;
+  border: 1px solid #dde7ee;
+  border-radius: 8px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.message-box:hover {
+  background-color: #e5effa;
+}
+
+.post-thumb {
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+@media (max-width: 520px) {
+  .container {
+    padding: 16px;
+  }
+
+  .header h1 {
+    font-size: 19px;
+  }
+
+  .text {
+    font-size: 14px;
+  }
+}
